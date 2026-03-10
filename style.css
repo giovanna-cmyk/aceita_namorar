@@ -1,0 +1,16 @@
+#conteudo{
+    font-family: 'Times New Roman', Times, serif;
+    justify-content: center;
+    display: flex;
+    align-items: end;
+    list-style: none;
+    margin: 320px;
+    font-size: 35px;
+    
+}
+
+.caixa-estrutura{
+    display: flex;
+   
+    
+}
